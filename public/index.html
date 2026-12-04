@@ -101,7 +101,7 @@ nav.top{display:none}
 .grid5 .soc:last-child{grid-column:span 2}
 .sec{padding-top:64px}
 footer{padding-bottom:130px}
-.bottombar{display:grid;position:fixed;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:10px;right:10px;z-index:20;height:70px;border-radius:24px;background:rgba(18,12,56,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(245,196,81,.25);grid-template-columns:repeat(4,1fr);align-items:center;text-align:center}
+.bottombar{display:grid;position:fixed;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:10px;right:10px;z-index:20;height:70px;border-radius:24px;background:rgba(18,12,56,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(245,196,81,.25);grid-template-columns:repeat(5,1fr);align-items:center;text-align:center}
 .bottombar a{color:var(--mut);font-size:12px;font-weight:700;display:flex;flex-direction:column;gap:2px}
 .bottombar a:nth-child(2){color:var(--gold);font-weight:900}
 .bottombar span{font-size:20px}
@@ -123,7 +123,9 @@ footer{padding-bottom:130px}
     <a href="#social" class="btn-line">قنواتي</a>
     <a href="test.html" class="btn-gold" style="padding:12px 24px;border-radius:14px">اعرف مستواك</a>
     <a href="lessons.html" class="btn-line">الدروس</a>
-    <a href="#features" class="btn-line">العب</a>
+    <a href="listen.html" class="btn-line">استمع</a>
+    <a href="play.html" class="btn-line">العب</a>
+    <a href="ladder.html" class="btn-line">السلّم</a>
     <a href="#features" class="btn-line">CILS</a>
   </nav>
 </header>
@@ -182,10 +184,10 @@ footer{padding-bottom:130px}
       <span class="go">ابدأ التجهيز ←</span>
     </a>
     <a href="reading.html" class="bx" style="--c:#FF9A4A;--g:rgba(255,154,74,.2);animation-delay:.08s"><span class="emoji">🍝</span><span class="eyebrow">STORIE</span><h3>قراية</h3><p>قصص قصيرة لكل مستوى بالكلمات الصعبة والنطق.</p><span class="go">اقرا ←</span></a>
-    <a href="#" class="bx" style="--c:#FF6B81;--g:rgba(255,107,129,.2);animation-delay:.16s"><span class="emoji">🎧</span><span class="eyebrow">ASCOLTO</span><h3>استماع</h3><p>حوارات بصوت إيطالي أصلي — اسمع وجاوب.</p><span class="go">اسمع ←</span></a>
-    <a href="#" class="bx w2" style="--c:#6EA0FF;--g:rgba(110,160,255,.22);animation-delay:.24s"><span class="tag">جديد</span><span class="eyebrow">GIOCHI</span><h3>العب بالإيطالي</h3><p>وصّل الكلمة بمعناها، ميّز الأصوات المتشابهة، وركّب الكلمة حرف حرف.</p><span class="go">العب ←</span></a>
+    <a href="listen.html" class="bx" style="--c:#FF6B81;--g:rgba(255,107,129,.2);animation-delay:.16s"><span class="tag">جديد</span><span class="emoji">🎧</span><span class="eyebrow">ASCOLTO</span><h3>استماع</h3><p>حوارات وقصص بالإيطالي مكتوبة ومسموعة، واضغط على أي كلمة تعرف معناها.</p><span class="go">اسمع ←</span></a>
+    <a href="play.html" class="bx w2" style="--c:#6EA0FF;--g:rgba(110,160,255,.22);animation-delay:.24s"><span class="tag">جديد</span><span class="eyebrow">GIOCHI</span><h3>العب بالإيطالي</h3><p>وصّل الكلمة بمعناها، وركّب الكلمة حرف حرف، في ٦ مواضيع.</p><span class="go">العب ←</span></a>
     <a href="lessons.html" class="bx w2" style="--c:#43D39E;--g:rgba(67,211,158,.2);animation-delay:.32s"><span class="tag">جديد</span><span class="eyebrow">LEZIONI A1</span><h3>دروس من الصفر</h3><p>٥ دروس بشرح مصري وأمثلة وكويز بعد كل درس، ولو غلطت أقولك الصح وليه.</p><span class="go">ابدأ الدروس ←</span></a>
-    <a href="#" class="bx w2" style="--c:#F5C451;--g:rgba(150,30,60,.55);animation-delay:.4s"><span class="eyebrow">سلّم الماسترو · كل ليلة كلمة</span><h3>كلمة واحدة… وسلّم كامل</h3>
+    <a href="ladder.html" class="bx w2" style="--c:#F5C451;--g:rgba(150,30,60,.55);animation-delay:.4s"><span class="eyebrow">سلّم الماسترو · كل ليلة كلمة</span><h3>كلمة واحدة… وسلّم كامل</h3>
       <div class="lad"><span class="word">Felice</span><b>›</b><span class="word" style="animation-delay:.8s">Contento</span><b>›</b><span class="word" style="animation-delay:1.6s">Lieto</span><b>›</b><span class="word" style="animation-delay:2.4s">Entusiasta</span></div>
       <span class="go">اطلع السلّم ←</span></a>
   </div>
@@ -218,8 +220,11 @@ footer{padding-bottom:130px}
   <a href="#about"><span>👤</span>نبذة عني</a>
   <a href="test.html"><span>🎯</span>اعرف مستواك</a>
   <a href="lessons.html"><span>📚</span>الدروس</a>
+  <a href="listen.html"><span>🎧</span>استمع</a>
   <a href="#social"><span>📱</span>قنواتي</a>
 </nav>
 </div>
+<script src="firebase-config.js"></script>
+<script src="auth.js" defer></script>
 </body>
 </html>
